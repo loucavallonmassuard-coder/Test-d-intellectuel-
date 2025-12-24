@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>VERITABLE TEST DINTELIGENCE</title>
+</head>
+<body style="background-color: green;">
+<h1>VERITABLE TEST DINTELIGENCE</h1>
+<h3>EXERCICE 1 :</h3>
+<p style="color: pink;">Le rat est il beauté?</p>
+<p><em>en fonction de votre reponse vous
+serez renvoyer vers une page wikipédia qui
+vous correspond</em></p>
+<img src="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F6d%2F75%2F38%2F6d7538c910ea078213a6ffc65749.jpg&f=1&ipt=b34c3c1279db610d279f8c0623d981cfc13e8bb178b6c3783e89c77dd5f40b96&ipo=images"
+     width="200" height="100"><br><br>
+<button>
+  <a href="https://fr.wikipedia.org/wiki/Intelligence">
+    il est beau
+  </a>
+</button>
+<button>
+  <a href="https://fr.wikipedia.org/wiki/Stupidit%C3%A9">
+    il est laideur
+  </a>
+</button>
+</body>
+</html>
